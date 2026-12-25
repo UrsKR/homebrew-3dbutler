@@ -1,6 +1,6 @@
 cask "3dbutler" do
-  version "1.1.1"
-  sha256 "30999461615967d266762ad3250f8aac7592782b78453bd1ebb9f213e3428ec0"
+  version "1.2.0"
+  sha256 "976600d7e3447249d7d082151467254cb0571ca023bb547f99ff9498edec1217"
 
   url "https://github.com/UrsKR/3dbutler/releases/download/v#{version}/3D-Butler-#{version}.dmg"
   name "3D Butler"
