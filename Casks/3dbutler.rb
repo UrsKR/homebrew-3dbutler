@@ -1,6 +1,6 @@
 cask "3dbutler" do
-  version "1.0.0"
-  sha256 "23914c16af9bae7b1163b29ef82bd1caf4f5151a35c2e8fd5daf2b2c4d3108d3"
+  version "1.1.1"
+  sha256 "30999461615967d266762ad3250f8aac7592782b78453bd1ebb9f213e3428ec0"
 
   url "https://github.com/UrsKR/3dbutler/releases/download/v#{version}/3D-Butler-#{version}.dmg"
   name "3D Butler"
@@ -25,7 +25,7 @@ cask "3dbutler" do
   ]
 
   caveats <<~EOS
-    3D Butler is not signed by Apple. On the first start, macOS refuses to open it:
+    3D Butler is unsigned. On first launch, macOS refuses to open it:
     open System Settings > Privacy & Security and click "Open Anyway" once.
   EOS
 end
