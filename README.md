@@ -1,7 +1,7 @@
 # Homebrew tap for 3D Butler
 
 [3D Butler](https://github.com/UrsKR/3dbutler) is a locally run manager for 3D printing models.
-This tap installs its macOS application with [Homebrew](https://brew.sh).
+This tap installs its application for macOS and Linux with [Homebrew](https://brew.sh).
 
 ## Install
 
@@ -9,8 +9,10 @@ This tap installs its macOS application with [Homebrew](https://brew.sh).
 brew install --cask urskr/3dbutler/3dbutler
 ```
 
-3D Butler is not signed by Apple. On the first start, macOS refuses to open it: open
+On macOS: 3D Butler is not signed by Apple. On the first start, macOS refuses to open it: open
 System Settings > Privacy & Security and click "Open Anyway" once.
+
+On Linux: 3D Butler is installed as a Flatpak for your user account. This needs Flatpak and an x86-64 processor.
 
 ## Update
 
